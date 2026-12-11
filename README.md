@@ -1,7 +1,7 @@
 # La Ménagerie — puzzles d'échecs féeriques
 
 Jeu web mobile, sans dépendance. Ouvrir `index.html` ou publier via GitHub Pages
-(`https://<compte>.github.io/kiafekoi/echecs-feeriques/`). Installable sur l'écran d'accueil (PWA).
+(`https://francoquecigrue.github.io/la-menagerie/`). Installable sur l'écran d'accueil (PWA).
 
 Principe : chaque chapitre présente une pièce féerique (fiche interactive), puis 5 problèmes
 « mat en N » où elle est indispensable. Finir un chapitre débloque la pièce suivante.
